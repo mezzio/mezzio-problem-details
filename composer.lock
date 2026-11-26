@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0de26ef43ed09eca2a73706b8b37148b",
+    "content-hash": "61bec54c1b814db505e65e554b65c743",
     "packages": [
         {
             "name": "fig/http-message-util",
@@ -1437,16 +1437,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.21.22",
+            "version": "0.22.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "58a6f9aaa3e81488c0d31a67cc4d0860a2b1dfd8"
+                "reference": "341400f07cd473d76d084faea204a17e2edac241"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/58a6f9aaa3e81488c0d31a67cc4d0860a2b1dfd8",
-                "reference": "58a6f9aaa3e81488c0d31a67cc4d0860a2b1dfd8",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/341400f07cd473d76d084faea204a17e2edac241",
+                "reference": "341400f07cd473d76d084faea204a17e2edac241",
                 "shasum": ""
             },
             "require": {
@@ -1503,7 +1503,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.21.22"
+                "source": "https://github.com/boundwize/structarmed/tree/0.22.12"
             },
             "funding": [
                 {
@@ -1511,8 +1511,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-15T23:49:03+00:00",
-            "published-time": "2026-11-15T23:49:31+00:00"
+            "time": "2026-11-26T08:29:01+00:00",
+            "published-time": "2026-11-26T08:29:29+00:00"
         },
         {
             "name": "carthage-software/mago",
